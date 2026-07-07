@@ -1,0 +1,58 @@
+# This .gitignore is tailored for Unity projects.
+
+# ========= Unity generated folders
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+
+# ========= OS generated files
+.DS_Store
+Thumbs.db
+
+# ========= Visual Studio / IDE
+.vs/
+.vscode/
+.idea/
+
+# ========= Visual Studio / Mono develop files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# ========= Rider
+*.sln.iml
+
+# ========= Unity generated metadata
+*.pidb.meta
+
+# ========= Packed/Build files
+*.apk
+*.aab
+*.unitypackage
+
+# ========= Crashlytics
+crashlytics-build.properties
+
+# ========= Logs
+*.log
+
+# ========= Misc
+ExportedObj/
+sysinfo.txt
+
+# Ignore build output directories
+/Build/
+/Builds/
